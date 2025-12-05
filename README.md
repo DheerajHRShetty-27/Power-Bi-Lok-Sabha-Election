@@ -1,6 +1,6 @@
 # 🗳️ Lok Sabha Election 2024 – Interactive Power BI Dashboard
 
-![Dashboard Preview](Screenshot 2025-12-05 214308.png)
+![Dashboard Preview](election pic.png)
 
 This project presents an **interactive Power BI dashboard** that visualizes the results of the **Lok Sabha Election 2024**.  
 It showcases party-wise performance, vote share distribution, constituency-level insights, and national voting statistics based on publicly available election data.
